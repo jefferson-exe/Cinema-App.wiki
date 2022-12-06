@@ -1,0 +1,1 @@
+Basic wiki page footer
